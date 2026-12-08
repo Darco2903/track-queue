@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { TrackQueue } from "../../src";
+import { TrackQueue } from "../../src/index.js";
 
 //////////////////////////
 // TrackQueue tests
