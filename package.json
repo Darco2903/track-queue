@@ -1,6 +1,6 @@
 {
     "name": "@darco2903/track-queue",
-    "version": "1.1.3",
+    "version": "1.2.0",
     "author": "Darco2903",
     "description": "Strongly-typed queue that tracks a current position, with next/previous navigation.",
     "keywords": [
